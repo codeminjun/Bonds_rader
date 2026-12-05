@@ -1,7 +1,7 @@
 {
   "sofr_spread": {
     "triggered_at": "2026-12-01T03:22:54.187874+00:00",
-    "resolved_at": null,
+    "resolved_at": "2026-12-05T03:12:02.193247+00:00",
     "message": "스프레드 +8bp"
   }
 }
