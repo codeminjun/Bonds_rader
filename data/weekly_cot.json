@@ -106,5 +106,14 @@
     "open_interest": 6247430,
     "prev_net_position": -2301327,
     "net_change_pct": -7.87
+  },
+  {
+    "report_date": "2026-12-16",
+    "leveraged_net_position": -2539222,
+    "leveraged_long": 662902,
+    "leveraged_short": 3202124,
+    "open_interest": 6315217,
+    "prev_net_position": -2583067,
+    "net_change_pct": 1.7
   }
 ]
