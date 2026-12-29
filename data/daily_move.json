@@ -1306,5 +1306,11 @@
     "move_index": 88.69,
     "prev_close": 82.73,
     "change_pct": 7.2
+  },
+  {
+    "date": "2026-12-29",
+    "move_index": 89.14,
+    "prev_close": 88.69,
+    "change_pct": 0.51
   }
 ]
